@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+plotly
+pmdarima
+statsmodels
+scikit-learn
+openpyxl
